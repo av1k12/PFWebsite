@@ -32,6 +32,31 @@ export function Projects() {
                     </span>
                   ))}
                 </div>
+
+                {project.links ? (
+                  <div className="mt-5 flex flex-wrap gap-4 text-sm">
+                    {project.links.live ? (
+                      <a
+                        href={project.links.live}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#ededed] underline decoration-neutral-600 underline-offset-4 transition-colors hover:decoration-neutral-300"
+                      >
+                        Live site
+                      </a>
+                    ) : null}
+                    {project.links.github ? (
+                      <a
+                        href={project.links.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-[#ededed] underline decoration-neutral-600 underline-offset-4 transition-colors hover:decoration-neutral-300"
+                      >
+                        GitHub
+                      </a>
+                    ) : null}
+                  </div>
+                ) : null}
               </div>
             </GlassCard>
           </motion.article>
