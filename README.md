@@ -1,31 +1,38 @@
 # Portfolio Website
 
-Personal portfolio built with Next.js, TypeScript, Tailwind CSS, and Framer Motion. Features a dark-first, fluid glassmorphic UI showcasing software engineering experience, distributed systems research, and quantitative/ML projects.
+Personal portfolio for Avaneesh Konda — Purdue CS & Math '28.
 
-Live site: [pf-website-seven.vercel.app](https://pf-website-seven.vercel.app/)
+Live at **[pf-website-seven.vercel.app](https://pf-website-seven.vercel.app/)**
 
-## Tech Stack
+## What it is
 
-- Framework: Next.js (App Router)
-- Language: TypeScript
-- Styling: Tailwind CSS
-- Animations: Framer Motion
-- Icons: Lucide React
-- Deployment: Vercel
+A single-page portfolio with a dark-first, glassmorphic UI: hero and contact links, experience (internships and research roles), featured projects (the GNN options-pricing engine and the Hoppr campus delivery platform), a technical skills breakdown, Purdue coursework, and a few things beyond the terminal.
 
-## Key Sections
+## Tech stack
 
-- Hero: Bio, current focus, and contact links
-- Experience: Roles at Cincinnati Insurance, The Data Mine (Feenix Group), Prof. Datta's Lab, and Fifth Third Bank
-- Featured Projects: Graph Neural Network Options Pricing Engine, Real-Time Campus Delivery Platform
-- Technical Arsenal: Core languages, distributed systems, databases, and Purdue coursework
-- Beyond the Terminal: Personal interests and engineering pursuits outside software
+- **Framework:** Next.js 16 (App Router), React 19
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS 4
+- **Animations:** Framer Motion
+- **Icons:** Lucide React
+- **Deployment:** Vercel
 
-## Getting Started
+## Project structure
 
-Clone the repository and install dependencies:
+```
+app/            App Router entry: layout, page, global styles
+components/     Hero, experience, projects, skills, interests, navbar, footer, …
+lib/            Site content (experience, projects, skills) and motion helpers
+public/         Static assets
+```
+
+Site content lives in `lib/data.ts` — experience, projects, and skills are data, not hardcoded JSX, so updating the resume means editing one file.
+
+## Running locally
 
 ```bash
-git clone [https://github.com/avlk12/YOUR-REPO-NAME.git](https://github.com/avlk12/YOUR-REPO-NAME.git)
-cd YOUR-REPO-NAME
+git clone https://github.com/av1k12/PFWebsite.git
+cd PFWebsite
 npm install
+npm run dev     # http://localhost:3000
+```
